@@ -632,7 +632,7 @@ FROSTLINE builds on the following technologies and open-source projects:
 
 ## Team
 
-**Developed collaboratively by Team FROSTLINE.**
+**Developed collaboratively by Team Ctrl + Slay.**
 
 ---
 
